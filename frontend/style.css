@@ -1,0 +1,402 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #071321;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+.navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0a1b2d;
+    border-bottom: 1px solid #1b3448;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #20d5c2;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #c5d3df;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #20d5c2;
+}
+
+.nav-button,
+.primary-button {
+    background: linear-gradient(135deg, #16b9ad, #2588e8);
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #16b9ad40;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 600px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 80% 45%, #123b4b 0%, transparent 35%),
+        #071321;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.tagline {
+    color: #20d5c2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #20d5c2;
+}
+
+.hero-description {
+    color: #b3c2d0;
+    font-size: 17px;
+    max-width: 540px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-button {
+    color: #ffffff;
+    border: 1px solid #557083;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    border-color: #20d5c2;
+    color: #20d5c2;
+}
+
+.hero-note {
+    color: #8094a5;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+/* Eye visual */
+
+.hero-visual {
+    width: 350px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.eye-circle {
+    width: 270px;
+    height: 270px;
+    border: 2px solid #20d5c2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: radial-gradient(circle, #174e62, #0a1b2d 70%);
+    box-shadow: 0 0 60px #20d5c230;
+}
+
+.eye-symbol {
+    font-size: 110px;
+    color: #20d5c2;
+    text-shadow: 0 0 30px #20d5c2;
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid #20d5c280;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 320px;
+    height: 320px;
+}
+
+.orbit-two {
+    width: 370px;
+    height: 370px;
+    border-style: dashed;
+    animation: rotate 20s linear infinite;
+}
+
+.visual-label {
+    color: #20d5c2;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 45px;
+}
+
+/* About section */
+
+.about,
+.screening {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.about {
+    background: #0a1b2d;
+}
+
+.about h2,
+.screening h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about > p:last-child,
+.screening > p:last-of-type {
+    color: #b3c2d0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Screening section */
+
+.screening {
+    background: #071321;
+}
+
+.screening button {
+    margin-top: 28px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    background: linear-gradient(135deg, #16b9ad, #2588e8);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    background: #0a1b2d;
+    border-top: 1px solid #1b3448;
+    padding: 28px 10%;
+    text-align: center;
+    color: #8094a5;
+    font-size: 13px;
+}
+
+/* Animation */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 7%;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .eye-circle {
+        width: 210px;
+        height: 210px;
+    }
+
+    .eye-symbol {
+        font-size: 85px;
+    }
+
+    .orbit-one {
+        width: 250px;
+        height: 250px;
+    }
+
+    .orbit-two {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+/* Patient Registration Form */
+
+#patientForm {
+    max-width: 600px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: #0a1b2d;
+    border: 1px solid #1b3448;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 15px 45px #00000030;
+}
+
+#patientForm label {
+    display: block;
+    color: #dce8f0;
+    margin: 18px 0 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#patientForm input,
+#patientForm select,
+#patientForm textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: #071321;
+    color: #ffffff;
+    border: 1px solid #29445a;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+}
+
+#patientForm input:focus,
+#patientForm select:focus,
+#patientForm textarea:focus {
+    border-color: #20d5c2;
+    box-shadow: 0 0 0 3px #20d5c220;
+}
+
+#patientForm textarea {
+    resize: vertical;
+}
+
+#patientForm button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(135deg, #16b9ad, #2588e8);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#patientForm button:hover {
+    opacity: 0.9;
+}
+
+#registrationMessage {
+    margin-top: 15px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    #patientForm {
+        padding: 22px;
+    }
+}

@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Registration | RetinaCare AI</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .dashboard-link {
+            display: none;
+            margin-top: 20px;
+            padding: 13px 22px;
+            background: #12c9df;
+            color: #061426;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 25px;
+            text-align: center;
+        }
+
+        .dashboard-link:hover {
+            background: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">RetinaCare <span>AI</span></div>
+        <a href="index.html" class="nav-button">Back to Home</a>
+    </header>
+
+    <main class="screening">
+
+        <p class="tagline">PATIENT INFORMATION</p>
+
+        <h2>Patient Registration</h2>
+
+        <p>
+            Please enter your details to create your patient record.
+        </p>
+
+        <form id="patientForm">
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName"
+                   placeholder="Enter your full name" required>
+
+            <label for="dateOfBirth">Date of Birth</label>
+            <input type="date" id="dateOfBirth"
+                   name="dateOfBirth" required>
+
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="phoneNumber">Phone Number</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber"
+                   placeholder="Enter phone number" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter email address" required>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address"
+                      placeholder="Enter your address"
+                      rows="4" required></textarea>
+
+            <button type="submit">
+                Register Patient
+            </button>
+
+            <p id="registrationMessage"></p>
+
+            <a href="dashboard.html"
+               id="dashboardLink"
+               class="dashboard-link">
+                Go to Patient Dashboard →
+            </a>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 RetinaCare AI</p>
+        <p>AI-assisted screening support — not a medical diagnosis.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

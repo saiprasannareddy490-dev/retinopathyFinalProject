@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Dashboard | RETINEX</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #061426;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 7%;
+            background: #091c30;
+            border-bottom: 1px solid #17374d;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .logo span {
+            color: #20d5e8;
+        }
+
+        .nav-button {
+            color: #20d5e8;
+            text-decoration: none;
+            border: 1px solid #20d5e8;
+            padding: 10px 18px;
+            border-radius: 25px;
+        }
+
+        .screening {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .tagline {
+            color: #20d5e8;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        h2 {
+            font-size: 34px;
+            margin: 12px 0;
+        }
+
+        .intro {
+            color: #b8cadb;
+            line-height: 1.6;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .dashboard-card {
+            background: #0a1b2d;
+            border: 1px solid #1b3b53;
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .dashboard-card h3 {
+            color: #36d9ee;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        #patientInfo {
+            color: #d3e1ed;
+            line-height: 2;
+            overflow-wrap: anywhere;
+        }
+
+        #historyInfo {
+            color: #b8cadb;
+            line-height: 1.7;
+        }
+
+        .upload-card {
+            margin-top: 25px;
+        }
+
+        .upload-description {
+            color: #b8cadb;
+            line-height: 1.7;
+        }
+
+        input[type="file"] {
+            display: block;
+            width: 100%;
+            margin: 20px 0;
+            padding: 15px;
+            background: #10263b;
+            color: white;
+            border: 1px dashed #20d5e8;
+            border-radius: 10px;
+        }
+
+        #imagePreview {
+            min-height: 100px;
+            margin-top: 20px;
+            padding: 15px;
+            background: #071729;
+            border: 1px dashed #31536b;
+            border-radius: 12px;
+            color: #b8cadb;
+            text-align: center;
+        }
+
+        #screeningButton {
+            margin-top: 22px;
+            padding: 14px 25px;
+            background: #12c9df;
+            color: #061426;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        #screeningButton:disabled {
+            background: #536b7b;
+            color: #d0d8df;
+            cursor: not-allowed;
+        }
+
+        #uploadMessage {
+            color: #20d5c2;
+            margin-top: 15px;
+        }
+
+        #resultSection {
+            margin-top: 25px;
+            line-height: 1.7;
+        }
+
+        #predictionResult {
+            color: #20d5e8;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        #confidenceResult {
+            color: #d3e1ed;
+        }
+
+        #heatmapImage {
+            display: none;
+            max-width: 100%;
+            max-height: 450px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        #medicalDisclaimer {
+            color: #b8cadb;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+
+        .notice {
+            margin-top: 25px;
+            padding: 17px;
+            border-left: 4px solid #20d5e8;
+            background: #0a1b2d;
+            color: #b8cadb;
+            line-height: 1.6;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #91a9bd;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 15px 5%;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            h2 {
+                font-size: 27px;
+            }
+
+            .screening {
+                width: 92%;
+                margin: 30px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            RETINEX <span>AI</span>
+        </div>
+
+        <a href="register.html" class="nav-button">
+            Back to Registration
+        </a>
+
+    </header>
+
+    <main class="screening">
+
+        <p class="tagline">PATIENT PORTAL</p>
+
+        <h2>Patient Dashboard</h2>
+
+        <p class="intro">
+            Welcome to RETINEX. Manage your patient information
+            and prepare your retinal image for AI-assisted screening.
+        </p>
+
+        <div class="dashboard-grid">
+
+            <section class="dashboard-card">
+
+                <h3>Patient Details</h3>
+
+                <p id="patientInfo">
+                    Patient information will appear here.
+                </p>
+
+            </section>
+
+            <section class="dashboard-card">
+
+                <h3>Screening History</h3>
+
+                <p id="historyInfo">
+                    No screening records available yet.
+                </p>
+
+            </section>
+
+        </div>
+
+        <section id="dashboard-content"
+                 class="dashboard-card upload-card">
+
+            <h3>Retinal Image Screening</h3>
+
+            <p class="upload-description">
+                Select a retinal fundus photograph from your device.
+                You can preview the selected image before screening.
+            </p>
+
+            <label for="retinaImage">
+                Choose Retinal Image
+            </label>
+
+            <input
+                type="file"
+                id="retinaImage"
+                accept="image/*"
+            >
+
+            <div id="imagePreview">
+                <p>No image selected yet.</p>
+            </div>
+
+            <button
+                type="button"
+                id="screeningButton"
+                disabled
+            >
+                Continue to AI Screening
+            </button>
+
+            <p id="uploadMessage"></p>
+
+        </section>
+
+        <!-- AI SCREENING RESULTS -->
+
+        <section id="resultSection"
+                 class="dashboard-card"
+                 style="display: none;">
+
+            <h3>AI Screening Results</h3>
+
+            <p id="predictionResult"></p>
+
+            <p id="confidenceResult"></p>
+
+            <h3>Grad-CAM Explanation</h3>
+
+            <p class="upload-description">
+                This heatmap highlights image regions that influenced
+                the AI model's prediction.
+            </p>
+
+            <img
+                id="heatmapImage"
+                alt="Grad-CAM heatmap explanation"
+            >
+
+            <p id="medicalDisclaimer">
+                Research demonstration only. Not a medical diagnosis.
+            </p>
+
+        </section>
+
+        <div class="notice">
+
+            <strong>Important Medical Notice</strong><br>
+
+            RETINEX is being developed as an AI-assisted
+            diabetic retinopathy screening support system.
+            Its results are not a substitute for examination
+            and diagnosis by a qualified eye-care professional.
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 RETINEX | Vision Meets Intelligence</p>
+
+        <p>
+            AI-assisted screening support — not a medical diagnosis.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
